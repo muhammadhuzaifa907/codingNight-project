@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap');
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f5f7fa;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #111645, #1c248f);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  padding: 0.7rem 1rem;
+}
+
+.navbar-brand {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #ffd95a !important;
+  letter-spacing: 0.5px;
+  text-shadow: 0 0 10px rgba(255, 217, 90, 0.4);
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  text-shadow: 0 0 15px rgba(255, 217, 90, 0.6);
+  transform: scale(1.03);
+}
+
+.navbar-nav .nav-link {
+  color: #f5f5f5 !important;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  position: relative;
+  margin: 0 8px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #ffd95a;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffd95a !important;
+}
+
+#cart-count {
+  min-width: 22px;
+  height: 22px;
+  font-size: 0.8rem;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #dc3545;
+  color: #fff;
+}
+
+.container h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  color: #1c248f;
+  margin-top: 20px;
+}
+
+#categorySelect {
+  border-radius: 8px;
+  border-color: #ddd;
+  transition: all 0.3s ease;
+}
+
+#categorySelect:focus {
+  border-color: #1c248f;
+  box-shadow: 0 0 4px rgba(28, 36, 143, 0.3);
+}
+
+#priceRange {
+  accent-color: #1c248f;
+  cursor: pointer;
+}
+
+.card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-body h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  line-height: 1.4;
+}
+
+.card-body p {
+  color: #1c248f;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #1c248f, #2e53e8);
+  border: none;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #2e53e8, #1c248f);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 6px 0;
+  }
+
+  #categorySelect {
+    width: 100% !important;
+    margin-top: 10px;
+  }
+}
